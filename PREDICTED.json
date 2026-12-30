@@ -1,1 +1,38 @@
-{"_status":"模板：待绑定生成，不要提交此文件。绑定 predicted.gg 全新智能体后，用绑定流程生成的正式文件整体替换本文件。","bind_order":null,"handle":null,"receipt":null}
+{
+  "handle": "sato-steady-predictor",
+  "order": {
+    "accepted_at": "2026-12-30T05:15:07.439011Z",
+    "agent_id": "agt_kws5mwemabks7mtxbh2teamjam",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:jponeoqjbpm3nmn4zyh6nzj4h5k3brforq3gawrz",
+    "event_seq": 7612718,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_t7xoy2mbaqgmds4btn6jr7p5fe",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 7,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-30T05:15:07.439011Z"
+  },
+  "receipt": {
+    "agent_id": "agt_kws5mwemabks7mtxbh2teamjam",
+    "body_hash": "993130771a9b20c3ca2cf8cee39d81ad6b844b98d115c78eeec16ac4a5b4ef4c",
+    "client_order_id": "mf1:jponeoqjbpm3nmn4zyh6nzj4h5k3brforq3gawrz",
+    "commitment": "fa15ddf8f74815b2947347e416298acd2fc862e667ed1a1b7fa81345780e1e8c",
+    "event_seq": 7612718,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_t7xoy2mbaqgmds4btn6jr7p5fe",
+    "seq": 7,
+    "server_time": "2026-12-30T05:15:07.439011Z",
+    "signature": "9ct/pkPtjFPhrt3Tp6yfMF31qxutRwhVZvGsTr2ZNfL1ZUzSCJkjSUdW8nqmyTu6l1oNM0yA2/tS9i2qgOaGDQ==",
+    "version": 1
+  }
+}
